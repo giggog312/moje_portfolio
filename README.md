@@ -9,8 +9,8 @@ Každý blok obsahuje:
 ## Přehled bloků
 
 ## Blok 1 - Arduino meteostanice
--[praktická část](portfolio/blocks/blok-01.md)
--[teoretická část](portfolio/blocks/blok-01.md)
+- [praktická část](portfolio/blocks/blok-01.md)
+- [teoretická část](portfolio/blocks/blok-01.md)
 
 
 
